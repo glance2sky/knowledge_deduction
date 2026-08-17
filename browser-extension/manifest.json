@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "AI 划词解释助手",
+  "description": "在流程表单页面划词后，请求本地知识推演后端生成字段填写解释。",
+  "version": "0.1.0",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://jiandaoyun.com/*",
+        "https://*.jiandaoyun.com/*",
+        "https://jiandaoyun.com.cn/*",
+        "https://*.jiandaoyun.com.cn/*",
+        "https://jdy-jiandaoyun.hl.cn/*",
+        "https://*.jdy-jiandaoyun.hl.cn/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "AI 划词解释助手"
+  }
+}

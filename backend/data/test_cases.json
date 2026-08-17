@@ -1,0 +1,159 @@
+[
+  {
+    "id": "tc_001",
+    "formId": "contract-management",
+    "formName": "合同管理",
+    "workflowNode": "合同发起",
+    "selectedText": "合同金额",
+    "fieldName": "合同金额",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "来源"
+    ],
+    "notes": "检查金额字段是否说明币种、数字格式和审批敏感性。"
+  },
+  {
+    "id": "tc_002",
+    "formId": "contract-management",
+    "formName": "合同管理",
+    "workflowNode": "财务审核",
+    "selectedText": "付款方式",
+    "fieldName": "付款方式",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "付款计划",
+      "来源"
+    ],
+    "notes": "检查是否能解释分期、一次性、预付款等规则。"
+  },
+  {
+    "id": "tc_003",
+    "formId": "contract-management",
+    "formName": "合同管理",
+    "workflowNode": "法务审核",
+    "selectedText": "发票信息",
+    "fieldName": "发票信息",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "来源"
+    ],
+    "notes": "检查是否涉及抬头、税号和开票信息要求。"
+  },
+  {
+    "id": "tc_004",
+    "formId": "contract-management",
+    "formName": "合同管理",
+    "workflowNode": "合同发起",
+    "selectedText": "归属部门",
+    "fieldName": "归属部门",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "来源"
+    ],
+    "notes": "检查部门归属和责任人说明。"
+  },
+  {
+    "id": "tc_005",
+    "formId": "contract-management",
+    "formName": "合同管理",
+    "workflowNode": "领导审批",
+    "selectedText": "开票",
+    "fieldName": "备注说明",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "来源"
+    ],
+    "notes": "检查短词歧义补全和上下文理解能力。"
+  },
+  {
+    "id": "tc_006",
+    "formId": "contract-management",
+    "formName": "合同管理",
+    "workflowNode": "已生效",
+    "selectedText": "未明确规定事项",
+    "fieldName": "备注说明",
+    "expectedContains": [
+      "暂无明确规定",
+      "常规业务逻辑"
+    ],
+    "notes": "检查无答案兜底是否稳定。"
+  },
+  {
+    "id": "tc_007",
+    "formId": "expense-reimbursement",
+    "formName": "费用报销流程表",
+    "workflowNode": "报销提交",
+    "selectedText": "费用金额",
+    "fieldName": "费用金额",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "费用金额",
+      "expense-reimbursement-sop.md",
+      "来源"
+    ],
+    "notes": "检查费用报销表单只召回费用报销 SOP 中的金额字段规则。"
+  },
+  {
+    "id": "tc_008",
+    "formId": "expense-reimbursement",
+    "formName": "费用报销流程表",
+    "workflowNode": "财务复核",
+    "selectedText": "发票号码",
+    "fieldName": "发票号码",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "重复报销",
+      "expense-reimbursement-sop.md",
+      "来源"
+    ],
+    "notes": "检查费用报销票据信息与发票号码规则是否命中对应 SOP。"
+  },
+  {
+    "id": "tc_009",
+    "formId": "expense-reimbursement",
+    "formName": "费用报销流程表",
+    "workflowNode": "出纳付款",
+    "selectedText": "收款账户",
+    "fieldName": "收款账户",
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "收款账户",
+      "expense-reimbursement-sop.md",
+      "来源"
+    ],
+    "notes": "检查出纳付款场景下收款账户字段是否命中费用报销 SOP。"
+  },
+  {
+    "id": "tc_010",
+    "formId": "expense-reimbursement",
+    "formName": "费用报销流程表",
+    "workflowNode": "财务复核",
+    "selectedText": "附件说明",
+    "fieldName": "附件说明",
+    "formData": {
+      "报销事由": "企业数字化服务采购合同尾款报销",
+      "费用类型": "办公费",
+      "费用金额": "168000",
+      "所属项目": "2026 年企业数字化服务采购合同",
+      "发票类型": "电子发票",
+      "附件说明": "已上传发票和项目验收截图"
+    },
+    "expectedContains": [
+      "填写逻辑",
+      "注意事项",
+      "expense_contract_payment",
+      "2026 年企业数字化服务采购合同",
+      "验收后付款",
+      "来源"
+    ],
+    "notes": "检查费用报销附件说明是否触发表单联动规则，并读取合同管理最近或匹配历史提交记录。"
+  }
+]
